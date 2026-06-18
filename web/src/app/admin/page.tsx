@@ -162,7 +162,7 @@ export default function AdminPage() {
     if (!isAuthenticated || !token) return;
 
     const params = new URLSearchParams({
-      vid: "admin-udayps",
+      vid: "admin-rohit",
       device: "pc",
       fp: "admin",
       token: token,
@@ -172,7 +172,7 @@ export default function AdminPage() {
 
     ws.onopen = () => {
       setWsConnected(true);
-      ws.send(JSON.stringify({ type: "name", name: "udayps" }));
+      ws.send(JSON.stringify({ type: "name", name: "rohit" }));
     };
     ws.onclose = () => setWsConnected(false);
     ws.onerror = () => setWsConnected(false);
@@ -189,7 +189,7 @@ export default function AdminPage() {
                 name: chat.name ?? "anon",
                 text: chat.text,
                 ts: chat.ts ?? new Date().toISOString(),
-                isAdmin: !!(chat.isAdmin || chat.name === "udayps" || chat.visitorId === "admin-udayps"),
+                isAdmin: !!(chat.isAdmin || chat.name === "rohit" || chat.visitorId === "admin-rohit"),
                 visitorId: chat.visitorId,
               },
             ]);
@@ -298,7 +298,7 @@ export default function AdminPage() {
       JSON.stringify({
         type: "chat",
         text: chatInput.trim(),
-        name: "udayps",
+        name: "rohit",
         isAdmin: true,
       })
     );
@@ -564,7 +564,7 @@ export default function AdminPage() {
               )}
               <div className="space-y-3">
                 {allChat.map((m, i) => {
-                  const isAdmin = m.isAdmin || m.name === "udayps";
+                  const isAdmin = m.isAdmin || m.name === "rohit";
                   return (
                     <div
                       key={`${m.ts}-${i}`}

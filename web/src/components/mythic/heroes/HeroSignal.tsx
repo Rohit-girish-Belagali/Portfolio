@@ -21,7 +21,7 @@ import { onBooted, prefersReduced } from "@/lib/mythic/motion";
  */
 
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
 
 const TESTCARD_BARS = [
   "#ededf0",
@@ -322,8 +322,8 @@ export default function HeroSignal() {
       c.textAlign = "center";
 
       const lines = portrait
-        ? ["UDAY PRATAP", "SINGH", "PARIHAR"]
-        : ["UDAY PRATAP", "SINGH PARIHAR"];
+        ? ["ROHIT GIRISH", "BELAGALI"]
+        : ["ROHIT GIRISH", "BELAGALI"];
 
       // fit the widest line to the frame
       let size = th * 0.2;
@@ -358,11 +358,11 @@ export default function HeroSignal() {
 
       // roles, mono, with accent separators
       const parts: Array<[string, string]> = [
-        ["FULL-STACK", "#b9b9c3"],
+        ["SOFTWARE ENGINEERING", "#b9b9c3"],
         ["  ·  ", "#ccff3d"],
-        ["RPA & AUTOMATION", "#b9b9c3"],
+        ["MACHINE LEARNING", "#b9b9c3"],
         ["  ·  ", "#ccff3d"],
-        ["REVERSE ENGINEERING", "#b9b9c3"],
+        ["BLOCKCHAIN & WEB3", "#b9b9c3"],
       ];
       const measureRoles = () => {
         c.letterSpacing = `${(0.2 * roleSize).toFixed(2)}px`;
@@ -662,8 +662,8 @@ export default function HeroSignal() {
       {/* the visible name lives inside the shader texture — real h1 for SEO/AT */}
       {!fallback && (
         <h1 className="sr-only">
-          UDAY PRATAP SINGH PARIHAR — FULL-STACK · RPA &amp; AUTOMATION ·
-          REVERSE ENGINEERING
+          ROHIT GIRISH BELAGALI — SOFTWARE ENGINEERING · MACHINE LEARNING ·
+          BLOCKCHAIN &amp; WEB3
         </h1>
       )}
 
@@ -676,15 +676,15 @@ export default function HeroSignal() {
             ))}
           </div>
           <h1 className="font-display font-bold leading-[.95] tracking-[-.03em] text-[2.8rem] md:text-[clamp(3rem,8.5vw,8rem)]">
-            <span className="block">UDAY PRATAP</span>
-            <span className="text-stroke block">SINGH PARIHAR</span>
+            <span className="block">ROHIT GIRISH</span>
+            <span className="text-stroke block">BELAGALI</span>
           </h1>
           <div className="mt-4 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[.6rem] uppercase tracking-[.22em] text-muted md:mt-6 md:text-[.65rem]">
-            <span>Full-Stack</span>
+            <span>Software Engineering</span>
             <span aria-hidden="true" className="text-accent">·</span>
-            <span>RPA &amp; Automation</span>
+            <span>Machine Learning</span>
             <span aria-hidden="true" className="text-accent">·</span>
-            <span>Reverse Engineering</span>
+            <span>Blockchain &amp; Web3</span>
           </div>
         </div>
       )}

@@ -26,7 +26,7 @@ function ChatWidget({ theme = "dark" }: { theme?: "dark" | "light" | "glass" }) 
           </div>
         </div>
         <div className="flex items-start gap-2 flex-row-reverse">
-          <div className="text-[10px] uppercase text-accent font-bold tracking-wider mt-1">Uday</div>
+          <div className="text-[10px] uppercase text-accent font-bold tracking-wider mt-1">Rohit</div>
           <div className="text-sm px-3 py-2 rounded-lg bg-accent text-black">
             Glad you like it! Try scrolling.
           </div>

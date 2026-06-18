@@ -22,7 +22,7 @@ const DURS = [11, 17, 13, 21, 9, 23, 15, 19];
 type Toast = { id: string; name: string; text: string; self: boolean; admin?: boolean };
 
 function senderLabel(m: ChatMessage): string {
-  return m.admin ? "udayps" : m.self ? "you" : m.name;
+  return m.admin ? "rohit" : m.self ? "you" : m.name;
 }
 
 export default function PresenceOrbital() {

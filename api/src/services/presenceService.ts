@@ -8,7 +8,7 @@ import { identityRepository } from "../repositories/identityRepository";
  *  - same network (ip) → on a personal portfolio, same public IP = same person
  */
 function isSamePerson(c: Connection, r: Connection): boolean {
-  if (c.visitorId === "admin-udayps" || r.visitorId === "admin-udayps") return false;
+  if (c.visitorId === "admin-rohit" || r.visitorId === "admin-rohit") return false;
   if (c.visitorId === r.visitorId) return true;
   if (c.linkedVisitorIds?.has(r.visitorId) || r.linkedVisitorIds?.has(c.visitorId)) return true;
   if (r.ip && c.ip && c.ip === r.ip) return true;
@@ -82,7 +82,7 @@ class PresenceService {
 
     for (const c of this.connections) {
       if (!c.isOpen()) continue; // skip sockets already closing/dead
-      if (c.visitorId === "admin-udayps") {
+      if (c.visitorId === "admin-rohit") {
         continue;
       }
       nonAdminTabs += 1;

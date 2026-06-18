@@ -12,11 +12,11 @@ import {
 } from "@/lib/mythic/presence";
 
 /* ── identity (shared contract — do not change) ── */
-const NAME_L1 = "UDAY PRATAP";
-const NAME_L2 = "SINGH PARIHAR";
-const ROLES = ["FULL-STACK", "RPA & AUTOMATION", "REVERSE ENGINEERING"];
+const NAME_L1 = "ROHIT GIRISH";
+const NAME_L2 = "BELAGALI";
+const ROLES = ["SOFTWARE ENGINEERING", "MACHINE LEARNING", "BLOCKCHAIN & WEB3"];
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
 
 /* ── palette ── */
 const BG = "#070709";
@@ -1121,7 +1121,7 @@ export default function HeroOverwatch() {
       <div className="hox-head absolute left-[var(--pad)] top-[4.6rem] z-30 font-mono text-[.6rem] leading-[1.8] tracking-[.08em] text-muted md:top-[5.5rem] md:text-[.68rem]">
         <div>
           <span className="text-accent">OP: </span>
-          PORTFOLIO // GRID 22.71N 75.85E
+          PORTFOLIO // GRID 12.97N 77.59E
         </div>
         <div className="hox-clock text-faint">IST --:--:--</div>
         {/* one-shot presence event line (acquired / lost / rx intercepts) */}

@@ -66,7 +66,7 @@ export default function LivePresence() {
         ...prev.slice(-4),
         {
           id: msg.id,
-          name: msg.admin ? "udayps" : msg.self ? "you" : msg.name,
+          name: msg.admin ? "rohit" : msg.self ? "you" : msg.name,
           text: msg.text,
           self: msg.self,
           isAdmin: msg.admin,
@@ -246,7 +246,7 @@ export default function LivePresence() {
                   return (
                     <div key={m.id} className="break-words font-mono text-[.72rem] leading-relaxed">
                       <span className={isAdmin ? "font-bold text-accent" : self ? "text-accent" : "text-muted"}>
-                        {isAdmin ? "udayps" : self ? "you" : m.name}
+                        {isAdmin ? "rohit" : self ? "you" : m.name}
                       </span>
                       {!isAdmin && m.device === "mobile" && (
                         <span className="text-[.58rem] uppercase text-faint"> [mob]</span>

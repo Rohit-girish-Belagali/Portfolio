@@ -11,7 +11,7 @@ import { magnetize } from "@/lib/mythic/magnetic";
 import { scramble, splitChars } from "@/lib/mythic/text";
 import { usePresence } from "@/lib/mythic/presence";
 
-const ROLES = "FULL-STACK · RPA & AUTOMATION · REVERSE ENGINEERING";
+const ROLES = "MACHINE LEARNING · SOFTWARE ENGINEERING";
 
 const COPY =
   "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
@@ -35,7 +35,7 @@ const RET_FORMS = [RET_SQUARE, RET_GEAR, RET_DIAMOND] as const;
 const CLIP_HIDDEN = "inset(-15% 100.5% -15% -0.5%)";
 const CLIP_SHOWN = "inset(-15% -0.5% -15% -0.5%)";
 
-const DWG_NO = "UDAYPS-2026-001";
+const DWG_NO = "ROHITGB-2026-001";
 /** fake barcode stroke widths (px) for the titleblock footer */
 const BARS = [2, 1, 3, 1, 1, 2, 1, 4, 1, 1, 2, 3, 1, 2, 1, 1, 4, 2] as const;
 
@@ -1208,7 +1208,7 @@ export default function HeroSchematic() {
       } else if (step === 2)
         cellScramble(dateEl.current, dateEl.current?.textContent ?? "", "0123456789.");
       else if (step === 3)
-        cellScramble(dwgEl.current, DWG_NO, "0123456789UDAYPS-");
+        cellScramble(dwgEl.current, DWG_NO, "0123456789ROHITGB-");
       else cellScramble(obsEl.current, obsCurrent, "0123456789-/ ");
     };
 
@@ -1893,14 +1893,14 @@ export default function HeroSchematic() {
           </div>
 
           <h1
-            aria-label="Uday Pratap Singh Parihar"
+            aria-label="Rohit Girish Belagali"
             className="relative font-display font-bold leading-[.92] tracking-[-.04em] text-[2.8rem] md:text-[clamp(3rem,11.5vw,11rem)]"
           >
             <span ref={l1} className="block">
-              UDAY PRATAP
+              ROHIT GIRISH
             </span>
             <span ref={l2} className="text-stroke block">
-              SINGH PARIHAR
+              BELAGALI
             </span>
           </h1>
 
@@ -2033,7 +2033,7 @@ export default function HeroSchematic() {
           <div className="grid grid-cols-2 md:grid-cols-4">
             <div className="hsx-cell">
               <span className="hsx-lab">Drawn by</span>
-              <span className="hsx-val">UdayPS</span>
+              <span className="hsx-val">RohitGB</span>
             </div>
             <div className="hsx-cell">
               <span className="hsx-lab">Scale</span>

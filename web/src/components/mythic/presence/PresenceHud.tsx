@@ -19,7 +19,7 @@ const RX_HOLD_MS = 4000;
 const RX_MAX_CHARS = 48;
 
 function senderLabel(m: ChatMessage): string {
-  return m.admin ? "udayps" : m.self ? "you" : m.name;
+  return m.admin ? "rohit" : m.self ? "you" : m.name;
 }
 
 export default function PresenceHud() {

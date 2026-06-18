@@ -24,7 +24,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
 
   const token = url.searchParams.get("token") || "";
   let isValidAdmin = false;
-  if (rawVisitorId === "admin-udayps" && token) {
+  if (rawVisitorId === "admin-rohit" && token) {
     const db = getDb();
     const session = db
       .prepare("SELECT * FROM admin_sessions WHERE token = ? AND expires_at > ?")
@@ -34,7 +34,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
     }
   }
 
-  const visitorId = (rawVisitorId === "admin-udayps" && !isValidAdmin)
+  const visitorId = (rawVisitorId === "admin-rohit" && !isValidAdmin)
     ? `anon-${randomUUID().slice(0, 8)}`
     : rawVisitorId;
 
@@ -60,7 +60,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
   presenceService.add(conn);
 
   // persist the fingerprint ↔ ip ↔ visitor link (the cross-device identity graph)
-  if (fingerprint && ip && visitorId !== "admin-udayps") {
+  if (fingerprint && ip && visitorId !== "admin-rohit") {
     try {
       identityRepository.upsert({ fingerprint, ip, visitorId, device });
     } catch (err) {
@@ -70,7 +70,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
 
   // store a name against this connection's identity (used for cross-device auto-fill)
   const rememberName = (raw: string) => {
-    if (!fingerprint || !ip || visitorId === "admin-udayps") return;
+    if (!fingerprint || !ip || visitorId === "admin-rohit") return;
     const clean = raw.replace(/[^\p{L}\p{N} ._-]/gu, "").trim().slice(0, 24);
     if (!clean) return;
     try {
@@ -81,7 +81,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
   };
 
   // if this person (same browser / device / network) named themselves before, hand it back
-  if (ip && visitorId !== "admin-udayps") {
+  if (ip && visitorId !== "admin-rohit") {
     try {
       const known = identityRepository.findName({ visitorId, fingerprint, ip });
       if (known) conn.send(JSON.stringify({ type: "me", name: known }));
@@ -99,7 +99,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
     city: m.city,
     ts: m.ts,
     self: m.visitorId === visitorId,
-    isAdmin: m.visitorId === "admin-udayps",
+    isAdmin: m.visitorId === "admin-rohit",
   }));
   conn.send(JSON.stringify({ type: "history", messages: history }));
 
@@ -117,7 +117,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
     }
 
     if (msg.type === "hello") {
-      if (visitorId !== "admin-udayps") {
+      if (visitorId !== "admin-rohit") {
         const geo = await telemetryService.recordVisit({ visitorId, device, ip, payload: msg.payload || {} });
         ctx.city = geo.city || ctx.city;
       }
@@ -142,7 +142,7 @@ export function handleConnection(ws: WebSocket, req: IncomingMessage) {
         // `self` carries the sender's id; only their own client will match it
         presenceService.broadcastAll({
           type: "chat",
-          message: { id: m.id, name: m.name, text: m.text, device: m.device, city: m.city, ts: m.ts, self: visitorId, isAdmin: visitorId === "admin-udayps" },
+          message: { id: m.id, name: m.name, text: m.text, device: m.device, city: m.city, ts: m.ts, self: visitorId, isAdmin: visitorId === "admin-rohit" },
         });
       }
     }

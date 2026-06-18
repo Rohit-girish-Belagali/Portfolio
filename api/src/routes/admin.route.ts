@@ -211,7 +211,7 @@ router.get("/admin/dashboard", sessionAdminAuth, (_req, res) => {
         device, 
         city, 
         created_at AS ts,
-        (visitor_id = 'admin-udayps') AS isAdmin
+        (visitor_id = 'admin-rohit') AS isAdmin
       FROM chat_messages 
       ORDER BY created_at DESC 
       LIMIT 200

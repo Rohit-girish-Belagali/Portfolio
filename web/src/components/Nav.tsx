@@ -7,25 +7,25 @@ export default function Nav() {
       <a href="#hero" className="nav__brand inline-flex items-center" data-cursor="hover">
         {/* Variants rotate in order 02 → 06 → 10 → 11 on each load (see Effects -> initBrand) */}
         <span className="brand-variant items-baseline font-display text-[.98rem] font-semibold tracking-[.05em]">
-          UDAY PS
+          ROHIT GB
           <span className="ml-[.12rem] text-[1.4rem] leading-[0] text-accent">.</span>
         </span>
 
         <span className="brand-variant flex-col items-start gap-1 font-display text-base font-semibold tracking-[.04em]">
-          <span>UDAY PS</span>
+          <span>ROHIT GB</span>
           <span className="bv-ln h-[2px] w-full origin-left scale-x-[.4] bg-accent transition-transform duration-[450ms] ease-ease" />
         </span>
 
         <span className="brand-variant flex-col items-start gap-[.18rem] font-display leading-none">
           <span className="text-[1.15rem] font-bold tracking-[-.01em]">
-            Uday <b className="text-accent">PS</b>
+            Rohit <b className="text-accent">GB</b>
           </span>
-          <span className="text-[.55rem] uppercase tracking-[.3em] text-muted">Full-Stack · RPA</span>
+          <span className="text-[.55rem] uppercase tracking-[.3em] text-muted">ML · Software</span>
         </span>
 
         <span className="brand-variant items-center font-mono text-[.95rem] font-medium tracking-[.01em]">
           <span className="inline-flex">
-            <span className="text-accent">~/</span>uday-ps
+            <span className="text-accent">~/</span>rohit-gb
           </span>
           <span className="ml-[.3rem] inline-block h-[1.05em] w-2 animate-blink bg-accent" />
         </span>

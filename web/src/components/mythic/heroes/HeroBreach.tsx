@@ -14,12 +14,12 @@ import {
 } from "@/lib/mythic/presence";
 
 /* ── identity (shared contract — do not change) ── */
-const ROLES = ["FULL-STACK", "RPA & AUTOMATION", "REVERSE ENGINEERING"];
+const ROLES = ["SOFTWARE ENGINEERING", "MACHINE LEARNING", "BLOCKCHAIN & WEB3"];
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
 
 /* ── breach script ── */
-const CMD = "inject uday.exe --target=viewport";
+const CMD = "inject rohit.exe --target=viewport";
 const RESP = "[OK] HANDLE ACQUIRED · PID 0x1F93";
 
 /* rain alphabet — ASCII/hex/blocks only, safe in JetBrains Mono */
@@ -1182,12 +1182,12 @@ export default function HeroBreach() {
         <h1 className="hbx-name -mt-[12vh] text-center font-display font-bold leading-[.94] tracking-[-.04em] text-[clamp(2.6rem,12vw,3.4rem)] md:text-[clamp(3.6rem,9.5vw,9.5rem)]">
           <span className="block overflow-hidden">
             <span ref={l1} className="block">
-              UDAY PRATAP
+              ROHIT GIRISH
             </span>
           </span>
           <span className="block overflow-hidden">
             <span ref={l2} className="text-stroke block">
-              SINGH PARIHAR
+              BELAGALI
             </span>
           </span>
         </h1>

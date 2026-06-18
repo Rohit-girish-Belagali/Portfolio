@@ -22,36 +22,37 @@ const mono = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://udayps.com"),
+  metadataBase: new URL("https://rohitbelagali.com"),
   title: {
-    default: "Uday Pratap Singh — Full-Stack · RPA · Reverse Engineering",
-    template: "%s — Uday Pratap Singh",
+    default: "Rohit Girish Belagali — Software & Machine Learning Engineer",
+    template: "%s — Rohit Girish Belagali",
   },
   description:
-    "Uday Pratap Singh Parihar — Full-Stack Developer, RPA, Automation & Reverse Engineering. Building LLM-powered products, agentic workflows, and high-throughput systems that thrive where the documentation runs out.",
-  authors: [{ name: "Uday Pratap Singh Parihar" }],
+    "Rohit Girish Belagali — Software & Machine Learning Engineer. Specializing in cloud-native data infrastructure, machine learning pipelines, blockchain solutions, and quantum machine learning research.",
+  authors: [{ name: "Rohit Girish Belagali" }],
   keywords: [
-    "Full-Stack Developer",
-    "Reverse Engineering",
-    "RPA",
-    "Automation",
-    "LLM",
-    "Agentic Workflows",
-    "Indore",
+    "Software Engineer",
+    "Machine Learning",
+    "Data Infrastructure",
+    "Web3",
+    "Quantum Computing",
+    "Solidity",
+    "Python",
+    "Bengaluru",
   ],
   openGraph: {
-    title: "Uday Pratap Singh — Full-Stack · RPA · Reverse Engineering",
+    title: "Rohit Girish Belagali — Software & Machine Learning Engineer",
     description:
-      "Production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.",
+      "Software & Machine Learning engineering: Cloud-native data infrastructure, blockchain solutions, and quantum computing research.",
     type: "website",
     locale: "en_US",
-    siteName: "uday.exe",
+    siteName: "rohit.exe",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Uday Pratap Singh — Full-Stack · RPA · Reverse Engineering",
+    title: "Rohit Girish Belagali — Software & Machine Learning Engineer",
     description:
-      "Production features and ruthless automation: LLM-powered products, agentic workflows, high-throughput systems.",
+      "Software & Machine Learning engineering: Cloud-native data infrastructure, blockchain solutions, and quantum computing research.",
   },
   robots: { index: true, follow: true },
 };

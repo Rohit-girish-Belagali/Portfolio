@@ -8,13 +8,13 @@ import { GLYPHS, splitChars } from "@/lib/mythic/text";
 import { magnetize } from "@/lib/mythic/magnetic";
 import { prefersReduced } from "@/lib/mythic/motion";
 
-const EMAIL = "work@udayps.com";
+const EMAIL = "rohitgirishbelagali@gmail.com";
 
 const SOCIALS = [
-  { label: "GITHUB", href: "https://github.com/UdayPS-4o", external: true },
-  { label: "LINKEDIN", href: "https://www.linkedin.com/in/uday-ps/", external: true },
-  { label: "RÉSUMÉ", href: "/Resume__Uday_PS.pdf", external: true },
-  { label: "CALL", href: "tel:+918819923334", external: false },
+  { label: "GITHUB", href: "https://github.com/Rohit-girish-Belagali", external: true },
+  { label: "LINKEDIN", href: "https://www.linkedin.com/in/rohit-belagali", external: true },
+  { label: "RÉSUMÉ", href: "/Resume__Rohit_Belagali.pdf", external: true },
+  { label: "CALL", href: "tel:+919611581107", external: false },
 ];
 
 export default function Contact() {

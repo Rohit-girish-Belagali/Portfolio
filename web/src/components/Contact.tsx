@@ -16,12 +16,12 @@ export default function Contact() {
         </h2>
 
         <a
-          href="mailto:work@udayps.com"
+          href="mailto:rohitgirishbelagali@gmail.com"
           data-cursor="hover"
           data-magnetic
           className="group inline-flex items-center gap-4 font-display text-[clamp(1.6rem,5vw,3.4rem)] font-medium tracking-[-.02em] text-text transition-colors duration-[400ms] hover:text-accent"
         >
-          work@udayps.com
+          rohitgirishbelagali@gmail.com
           <svg
             viewBox="0 0 24 24"
             fill="none"
@@ -33,10 +33,10 @@ export default function Contact() {
 
         <div className="mt-[clamp(2.5rem,6vh,4rem)] flex flex-wrap gap-x-10 gap-y-5">
           {[
-            { label: "+91 8819923334", href: "tel:+918819923334" },
-            { label: "GitHub", href: "https://github.com/UdayPS-4o" },
-            { label: "LinkedIn", href: "https://www.linkedin.com/in/uday-ps/" },
-            { label: "Résumé ↓", href: "/Resume__Uday_PS.pdf" },
+            { label: "+91 9611581107", href: "tel:+919611581107" },
+            { label: "GitHub", href: "https://github.com/Rohit-girish-Belagali" },
+            { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-belagali" },
+            { label: "Résumé ↓", href: "/Resume__Rohit_Belagali.pdf" },
           ].map((l) => (
             <a
               key={l.label}
@@ -53,8 +53,8 @@ export default function Contact() {
       </div>
 
       <footer className="mt-[clamp(4rem,10vh,8rem)] flex flex-wrap justify-between gap-4 border-t border-line py-8 text-[.8rem] tracking-[.04em] text-faint">
-        <span>© 2026 Uday Pratap Singh Parihar</span>
-        <span>Indore · Madhya Pradesh · India</span>
+        <span>© 2026 Rohit Girish Belagali</span>
+        <span>Bengaluru · Karnataka · India</span>
         <span>Designed &amp; engineered from scratch</span>
       </footer>
     </section>

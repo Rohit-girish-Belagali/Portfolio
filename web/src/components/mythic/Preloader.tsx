@@ -17,7 +17,7 @@ type LogStatus = "ok" | "wait" | "warn";
 
 const LOG_LINES: Array<[string, LogStatus]> = [
   ["init payload_crypto.ko", "ok"],
-  ["mount /dev/uday", "ok"],
+  ["mount /dev/rohit", "ok"],
   ["probe frida.gadget … attached", "ok"],
   ["handshake: queue-it bypass", "wait"],
   ["spoof device.fingerprint", "ok"],
@@ -215,7 +215,7 @@ export default function Preloader() {
         {/* terminal log */}
         <div className="absolute left-[var(--pad)] top-[18%] max-w-[34rem] md:top-[22%]">
           <div className="mb-3 font-mono text-[.6rem] uppercase tracking-[.25em] text-faint">
-            uday.exe — boot sequence v2.6
+            rohit.exe — boot sequence v2.6
           </div>
           <div
             ref={logBox}

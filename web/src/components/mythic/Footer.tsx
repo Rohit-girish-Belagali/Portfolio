@@ -33,7 +33,7 @@ export default function Footer() {
     <footer className="relative border-t border-line">
       <div className="pad-x grid grid-cols-1 items-center gap-y-5 py-8 text-center md:grid-cols-3 md:text-left">
         <p className="font-mono text-[.62rem] uppercase tracking-[.18em] text-faint">
-          © 2026 UDAYPS — ALL SIGNALS MONITORED
+          © 2026 ROHITGB — ALL SIGNALS MONITORED
         </p>
 
         <div className="md:text-center">

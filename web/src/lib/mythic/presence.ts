@@ -138,9 +138,9 @@ function getCanvasFingerprint(): string {
     ctx.fillStyle = "#f60";
     ctx.fillRect(125, 1, 62, 20);
     ctx.fillStyle = "#069";
-    ctx.fillText("Uday Pratap Singh 😃", 2, 15);
+    ctx.fillText("Rohit Girish Belagali 😃", 2, 15);
     ctx.fillStyle = "rgba(102, 204, 0, 0.7)";
-    ctx.fillText("Uday Pratap Singh 😃", 4, 17);
+    ctx.fillText("Rohit Girish Belagali 😃", 4, 17);
     return canvas.toDataURL();
   } catch {
     return "";
@@ -363,7 +363,7 @@ function toChatMessage(raw: ServerChatMsg): ChatMessage {
 }
 
 function displayName(m: ChatMessage): string {
-  return m.admin ? "udayps" : m.self ? "you" : m.name;
+  return m.admin ? "rohit" : m.self ? "you" : m.name;
 }
 
 function applyPresence(p: ServerPresence): void {

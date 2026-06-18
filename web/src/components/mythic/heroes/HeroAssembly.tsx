@@ -11,7 +11,7 @@ import { onBooted, prefersReduced } from "@/lib/mythic/motion";
 /**
  * HeroAssembly — 00 / SIGNAL.
  * The name IS the particle system: ~28k GPU points whose home positions are
- * sampled from "UDAY PRATAP / SINGH PARIHAR" rasterized on an offscreen 2D
+ * sampled from "ROHIT GIRISH / BELAGALI" rasterized on an offscreen 2D
  * canvas. On boot the points start as a violet storm (rotating cloud + curl
  * noise) and ASSEMBLE into the acid-lit name over ~2.2s — the chaos→home morph
  * runs entirely in the vertex shader (uProgress + per-particle stagger with a
@@ -21,11 +21,11 @@ import { onBooted, prefersReduced } from "@/lib/mythic/motion";
  * falls back to huge DOM type over a static speckle field.
  */
 
-const LINE1 = "UDAY PRATAP";
-const LINE2 = "SINGH PARIHAR";
-const ROLES = ["Full-Stack", "RPA & Automation", "Reverse Engineering"];
+const LINE1 = "ROHIT GIRISH";
+const LINE2 = "BELAGALI";
+const ROLES = ["Software Engineering", "Machine Learning", "Blockchain & Web3"];
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
 
 /* ────────────────────────── shaders ────────────────────────── */
 
@@ -827,8 +827,8 @@ export default function HeroAssembly() {
         <>
           {/* the visible name is particles — real heading for AT/SEO */}
           <h1 className="sr-only">
-            Uday Pratap Singh Parihar — Full-Stack, RPA &amp; Automation,
-            Reverse Engineering
+            Rohit Girish Belagali — Software Engineering, Machine Learning,
+            Blockchain &amp; Web3
           </h1>
 
           {/* the page's only WebGL context */}
@@ -903,8 +903,8 @@ export default function HeroAssembly() {
 
             <div className="my-auto">
               <h1 className="massy-fb-item font-display font-bold leading-[.92] tracking-[-.04em] text-[2.6rem] md:text-[clamp(3rem,10.5vw,10rem)]">
-                <span className="block">UDAY PRATAP</span>
-                <span className="text-stroke block">SINGH PARIHAR</span>
+                <span className="block">ROHIT GIRISH</span>
+                <span className="text-stroke block">BELAGALI</span>
               </h1>
               <p className="massy-fb-item mt-6 max-w-[46ch] text-[.9rem] leading-[1.6] text-muted md:mt-8 md:text-[clamp(.9rem,1.25vw,1.05rem)]">
                 {COPY}

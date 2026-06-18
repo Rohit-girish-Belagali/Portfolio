@@ -18,10 +18,10 @@ const LINKS = [
 const OBSERVED_SECTIONS = ["hero", "capabilities", ...LINKS.map((l) => l.id)];
 
 const SOCIALS = [
-  { label: "work@udayps.com", href: "mailto:work@udayps.com" },
-  { label: "GitHub", href: "https://github.com/UdayPS-4o" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/uday-ps/" },
-  { label: "Résumé ↓", href: "/Resume__Uday_PS.pdf" },
+  { label: "rohitgirishbelagali@gmail.com", href: "mailto:rohitgirishbelagali@gmail.com" },
+  { label: "GitHub", href: "https://github.com/Rohit-girish-Belagali" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-belagali/" },
+  { label: "Résumé ↓", href: "/Resume__Rohit_Belagali.pdf" },
 ];
 
 /** lenis smooth-scroll to a section id, or to the top when id is null */
@@ -181,7 +181,7 @@ export default function Nav() {
         <a
           href="#hero"
           data-cursor="hover"
-          aria-label="uday-ps — back to top"
+          aria-label="rohit-gb — back to top"
           onClick={(e) => {
             e.preventDefault();
             scrollToSection(null);
@@ -189,7 +189,7 @@ export default function Nav() {
           className={`inline-flex items-center font-mono text-[.95rem] font-medium tracking-[.01em] ${FOCUS_RING}`}
         >
           <span>
-            <span className="text-accent">~/</span>uday-ps
+            <span className="text-accent">~/</span>rohit-gb
           </span>
           <span
             aria-hidden
@@ -439,7 +439,7 @@ function MobileMenu({ active, onClose, onNavigate }: MobileMenuProps) {
           ))}
         </div>
         <p className="mnav-meta mt-4 font-mono text-[.56rem] uppercase tracking-[.24em] text-faint">
-          Indore · India · IST
+          Bengaluru · India · IST
         </p>
       </div>
     </div>

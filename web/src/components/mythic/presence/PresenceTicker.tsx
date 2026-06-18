@@ -4,7 +4,7 @@
  * PresenceTicker — "status rail" presence variant.
  * A 28px hairline bar pinned to the very bottom edge of the viewport:
  *   left   = pulsing link dot + "LINK: N NODES · x PC / y MOB"
- *   center = last transmission preview ("rx uday: …", scramble-resolves in)
+ *   center = last transmission preview ("rx rohit: …", scramble-resolves in)
  *   right  = TRANSMIT button that expands the bar upward into a 300px chat drawer
  * Mobile shows only dot + count + TRANSMIT. The site HUD owns the bottom
  * corners at z-700, so on md+ all rail content stays within the center 60%.
@@ -20,7 +20,7 @@ import { scramble } from "@/lib/mythic/text";
 const DRAWER_H = 300;
 
 function senderLabel(m: ChatMessage): string {
-  return m.admin ? "udayps" : m.self ? "you" : m.name;
+  return m.admin ? "rohit" : m.self ? "you" : m.name;
 }
 
 export default function PresenceTicker() {

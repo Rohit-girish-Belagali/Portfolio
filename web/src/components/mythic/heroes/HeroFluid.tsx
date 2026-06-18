@@ -32,11 +32,11 @@ import { magnetize } from "@/lib/mythic/magnetic";
  * missing WebGL context falls back to DOM type over a static gradient.
  */
 
-const ROLES = ["Full-Stack", "RPA & Automation", "Reverse Engineering"];
+const ROLES = ["Software Engineering", "Machine Learning", "Blockchain & Web3"];
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
-const LINE_1 = "UDAY PRATAP";
-const LINE_2 = "SINGH PARIHAR";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
+const LINE_1 = "ROHIT GIRISH";
+const LINE_2 = "BELAGALI";
 
 const useIsoLayoutEffect =
   typeof window !== "undefined" ? useLayoutEffect : useEffect;
@@ -726,8 +726,7 @@ export default function HeroFluid() {
       <div className="pointer-events-none absolute inset-x-0 bottom-0 z-[2] h-[34%] bg-gradient-to-b from-transparent to-bg/60 md:hidden" />
 
       <h1 className="sr-only">
-        Uday Pratap Singh Parihar — Full-Stack, RPA &amp; Automation, Reverse
-        Engineering
+        Rohit Girish Belagali — Software Engineering, Machine Learning, Blockchain &amp; Web3
       </h1>
 
       {/* ── composition ── */}

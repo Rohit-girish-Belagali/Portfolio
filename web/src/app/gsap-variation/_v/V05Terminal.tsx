@@ -6,8 +6,8 @@ import { INTRO } from "./shared";
 
 const LINES: { text: string; kind: "cmd" | "out" | "name" }[] = [
   { text: "$ whoami", kind: "cmd" },
-  { text: "uday pratap singh parihar", kind: "name" },
-  { text: "// full-stack · rpa & automation · reverse engineering", kind: "out" },
+  { text: "rohit girish belagali", kind: "name" },
+  { text: "// software engineering · machine learning · blockchain & web3", kind: "out" },
   { text: "$ cat mission.txt", kind: "cmd" },
   { text: INTRO, kind: "out" },
   { text: "$ ./join --live-room", kind: "cmd" },
@@ -47,7 +47,7 @@ export default function V05Terminal() {
           <span className="h-3 w-3 rounded-full bg-accent3/80" />
           <span className="h-3 w-3 rounded-full bg-accent/80" />
           <span className="h-3 w-3 rounded-full bg-accent2/80" />
-          <span className="ml-3 text-[.72rem] text-faint">visitors@udayps:~</span>
+          <span className="ml-3 text-[.72rem] text-faint">visitors@rohit:~/portfolio</span>
         </div>
         <div className="space-y-2 p-6 text-[clamp(.8rem,1.6vw,1.05rem)] leading-relaxed">
           {LINES.map((l, i) => (

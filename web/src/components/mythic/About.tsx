@@ -11,10 +11,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: verified",
     body: (
       <>
-        Full-stack developer drawn to the <em className="not-italic text-accent">hard, undocumented edges</em> of
-        software. The work splits two ways: shipping clean product features people actually use, and building
-        automation that runs at a scale the original system{" "}
-        <em className="not-italic text-accent">was never designed to expect</em>.
+        Software engineer and researcher drawn to building <em className="not-italic text-accent">scalable systems and machine learning models</em>. The work splits between engineering cloud-native data infrastructure and exploring cutting-edge quantum machine learning algorithms.
       </>
     ),
   },
@@ -22,11 +19,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: cross-ref 03",
     body: (
       <>
-        On record: <em className="not-italic text-accent">founding engineer</em> who owned an entire logistics
-        platform end to end, software engineer wiring <em className="not-italic text-accent">LLM agents</em> into a
-        production chatbot, freelancer <em className="not-italic text-accent">reverse-engineering encrypted APIs</em>{" "}
-        — bypassing industrial queue systems and holding hundreds of concurrent sessions steady without anything
-        falling over.
+        On record: <em className="not-italic text-accent">SDE intern</em> developing LLM-powered automation, <em className="not-italic text-accent">ML research intern</em> engineering blockchain-enabled tracking systems, and author of peer-reviewed research in Quantum Machine Learning.
       </>
     ),
   },
@@ -34,40 +27,37 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: motive",
     body: (
       <>
-        The through-line: a stubborn curiosity about{" "}
-        <em className="not-italic text-accent">how things actually work</em> under the hood, and the patience to turn
-        that understanding into something dependable. Currently scanning for a team that ships fast and isn&apos;t
-        afraid of the messy problems.
+        Driven by a stubborn curiosity about <em className="not-italic text-accent">how complex systems behave</em> under the hood, and the patience to design robust pipelines. Looking to collaborate on high-impact backend, ML, or Web3 engineering challenges.
       </>
     ),
   },
 ];
 
 const STATS = [
-  { value: 7, suffix: "+", label: "products shipped end-to-end" },
-  { value: 4, suffix: "+", label: "platforms reverse-engineered" },
-  { value: 1, suffix: "M+", label: "users out-queued in one drop" },
-  { value: 3, suffix: "+", label: "years in production systems" },
+  { value: 3, suffix: "+", label: "products shipped end-to-end" },
+  { value: 1, suffix: "", label: "peer-reviewed QML publication" },
+  { value: 99, suffix: "%+", label: "uptime on optimized data pipelines" },
+  { value: 3, suffix: "", label: "completed engineering internships" },
 ];
 
 /* -------------------------------------------------- ascii portrait engine --- */
 
-const LIT_GLYPHS = "UPSX80@#%&▒";
+const LIT_GLYPHS = "RGBX80@#%&▒";
 const DIM_GLYPHS = " ·:+-=/\\*.";
 const LETTER_W = 5;
 const LETTER_H = 7;
 
 const GLYPH_FONT: Record<string, string[]> = {
-  U: ["X...X", "X...X", "X...X", "X...X", "X...X", "X...X", ".XXX."],
-  P: ["XXXX.", "X...X", "X...X", "XXXX.", "X....", "X....", "X...."],
-  S: [".XXXX", "X....", "X....", ".XXX.", "....X", "....X", "XXXX."],
+  R: ["XXXX.", "X...X", "X...X", "XXXX.", "X.X..", "X..X.", "X...X"],
+  G: [".XXXX", "X....", "X....", "X.XXX", "X...X", "X...X", ".XXXX"],
+  B: ["XXXX.", "X...X", "X...X", "XXXX.", "X...X", "X...X", "XXXX."],
 };
 
-/* "UPS" as a diagonal monogram staircase — fills a 3:4 portrait nicely. */
+/* "RGB" as a diagonal monogram staircase — fills a 3:4 portrait nicely. */
 const PLACEMENT: Array<{ ch: string; x: number; y: number }> = [
-  { ch: "U", x: 0, y: 0 },
-  { ch: "P", x: 4, y: 8 },
-  { ch: "S", x: 8, y: 16 },
+  { ch: "R", x: 0, y: 0 },
+  { ch: "G", x: 4, y: 8 },
+  { ch: "B", x: 8, y: 16 },
 ];
 const MONO_W = 13;
 const MONO_H = 23;
@@ -326,9 +316,9 @@ export default function About() {
             </div>
             <figcaption className="mt-4 grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5 font-mono text-[.62rem] uppercase tracking-[.16em]">
               <span className="text-faint">subject</span>
-              <span className="text-muted">UdayPS</span>
+              <span className="text-muted">RohitGB</span>
               <span className="text-faint">location</span>
-              <span className="text-muted">22.7196&deg;N 75.8577&deg;E</span>
+              <span className="text-muted">12.9716&deg;N 77.5946&deg;E</span>
               <span className="text-faint">status</span>
               <span className="text-accent">
                 Operational

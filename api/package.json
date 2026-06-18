@@ -1,5 +1,5 @@
 {
-  "name": "uday-portfolio-api",
+  "name": "rohit-portfolio-api",
   "version": "1.0.0",
   "private": true,
   "description": "Express + WebSocket + SQLite backend: live presence, visitor telemetry, chat.",

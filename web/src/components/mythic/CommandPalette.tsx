@@ -12,7 +12,7 @@ import {
 import gsap from "gsap";
 import { getLenis, lockScroll, unlockScroll, prefersReduced } from "@/lib/mythic/motion";
 
-const EMAIL = "work@udayps.com";
+const EMAIL = "rohitgirishbelagali@gmail.com";
 
 type Group = "GO" | "RUN" | "LNK";
 
@@ -41,9 +41,9 @@ const COMMANDS: Command[] = [
   { id: "run-copy-email", group: "RUN", label: "Copy email", hint: EMAIL, keywords: "copy email clipboard mail address", action: { type: "copy", text: EMAIL } },
   { id: "run-terminal", group: "RUN", label: "Open terminal", hint: "tty0", keywords: "terminal shell console tty cli", action: { type: "terminal" } },
   { id: "run-reboot", group: "RUN", label: "Replay boot sequence", hint: "reload", keywords: "boot reboot reload restart preloader replay", action: { type: "reload" } },
-  { id: "lnk-github", group: "LNK", label: "GitHub", hint: "↗ /UdayPS-4o", keywords: "github code repos git", action: { type: "link", href: "https://github.com/UdayPS-4o" } },
-  { id: "lnk-linkedin", group: "LNK", label: "LinkedIn", hint: "↗ /in/uday-ps", keywords: "linkedin profile network", action: { type: "link", href: "https://www.linkedin.com/in/uday-ps/" } },
-  { id: "lnk-resume", group: "LNK", label: "Résumé", hint: "↗ pdf", keywords: "resume cv pdf download", action: { type: "link", href: "/Resume__Uday_PS.pdf" } },
+  { id: "lnk-github", group: "LNK", label: "GitHub", hint: "↗ /Rohit-girish-Belagali", keywords: "github code repos git", action: { type: "link", href: "https://github.com/Rohit-girish-Belagali" } },
+  { id: "lnk-linkedin", group: "LNK", label: "LinkedIn", hint: "↗ /in/rohit-belagali", keywords: "linkedin profile network", action: { type: "link", href: "https://www.linkedin.com/in/rohit-belagali/" } },
+  { id: "lnk-resume", group: "LNK", label: "Résumé", hint: "↗ pdf", keywords: "resume cv pdf download", action: { type: "link", href: "/Resume__Rohit_Belagali.pdf" } },
 ];
 
 const GROUP_TINT: Record<Group, string> = {

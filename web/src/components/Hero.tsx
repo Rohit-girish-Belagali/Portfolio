@@ -5,8 +5,8 @@ import gsap from "gsap";
 import ThreeScene from "./ThreeScene";
 import Hero3D from "./Hero3D";
 
-const NAME_FIRST = "Uday Pratap";
-const NAME_LAST = "Singh Parihar";
+const NAME_FIRST = "Rohit Girish";
+const NAME_LAST = "Belagali";
 
 function GlitchName() {
   return (
@@ -83,11 +83,11 @@ export default function Hero() {
           ═══════════════════════════════════════════════════════════ */}
       <div className="pointer-events-none relative z-[2] hidden h-full flex-col justify-center gap-5 pad-x md:flex md:gap-6">
         <div className="gl-fade flex flex-wrap items-center gap-[.8rem] font-display text-[clamp(.7rem,1.4vw,.9rem)] uppercase tracking-[.25em] text-muted">
-          <span>Full-Stack</span>
+          <span>Software Engineering</span>
           <i className="not-italic text-accent">·</i>
-          <span>RPA &amp; Automation</span>
+          <span>Machine Learning</span>
           <i className="not-italic text-accent">·</i>
-          <span>Reverse Engineering</span>
+          <span>Blockchain &amp; Web3</span>
         </div>
 
         <div className="relative font-display text-[clamp(2.6rem,11vw,11rem)] font-bold leading-[1.0] tracking-[-.03em] md:leading-[.95]">
@@ -104,11 +104,10 @@ export default function Hero() {
 
         <div className="mt-1 flex max-w-[44ch] flex-col gap-5 md:gap-6">
           <p className="gl-fade pointer-events-auto text-[clamp(.9rem,1.4vw,1.1rem)] leading-[1.55] text-muted">
-            I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools
-            that thrive where the documentation runs out.
+            I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.
           </p>
           <div className="gl-fade pointer-events-auto flex gap-8 font-display text-[.82rem] tracking-[.05em]">
-            <span>Indore, India</span>
+            <span>Bengaluru, India</span>
             <span id="clock" className="text-accent">—</span>
           </div>
         </div>
@@ -120,11 +119,11 @@ export default function Hero() {
       <div className="pointer-events-none relative z-[2] flex h-full flex-col justify-end pb-24 px-5 md:hidden">
         {/* tags with ◆ separators */}
         <div className="mob-in flex flex-wrap items-center gap-x-2 gap-y-1 font-display text-[.6rem] uppercase tracking-[.18em] text-muted mb-3">
-          <span>Full-Stack</span>
+          <span>Software Engineering</span>
           <i className="not-italic text-accent text-[.5rem]">◆</i>
-          <span>RPA &amp; Automation</span>
+          <span>Machine Learning</span>
           <i className="not-italic text-accent text-[.5rem]">◆</i>
-          <span>Reverse Engineering</span>
+          <span>Blockchain &amp; Web3</span>
         </div>
 
         {/* name */}
@@ -138,13 +137,12 @@ export default function Hero() {
 
         {/* description */}
         <p className="mob-in pointer-events-auto text-[.88rem] leading-[1.6] text-muted mb-5 max-w-[38ch]">
-          I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools
-          that thrive where the documentation runs out.
+          I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.
         </p>
 
         {/* location + clock */}
         <div className="mob-in pointer-events-auto flex items-center gap-5 font-display text-[.78rem] tracking-[.05em]">
-          <span>Indore, India</span>
+          <span>Bengaluru, India</span>
           <span id="clock-mobile" className="text-accent">—</span>
         </div>
       </div>

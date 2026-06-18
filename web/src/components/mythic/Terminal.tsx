@@ -9,7 +9,7 @@ import { prefersReduced } from "@/lib/mythic/motion";
 /* static data + pure helpers                                          */
 /* ------------------------------------------------------------------ */
 
-const PROMPT = "uday@portfolio:~$";
+const PROMPT = "rohit@portfolio:~$";
 const KONAMI_SENTINEL = "__konami__";
 const MATRIX_GLYPHS = "アイウエオカキクケコサシスセソタチツテト0123456789!<>-_\\/[]{}=+*^?#";
 
@@ -82,10 +82,10 @@ const HELP_ITEMS: QItem[] = COMMANDS_HELP.map(([c, d]) =>
 );
 
 const WHOAMI_ITEMS: QItem[] = [
-  li("uday pratap singh parihar", "text-text"),
-  li("full-stack · rpa & automation · reverse engineering", "text-muted"),
-  li("indore, india · IST", "text-muted"),
-  li("turns closed systems into programmable ones — and queues into suggestions.", "text-faint"),
+  li("rohit girish belagali", "text-text"),
+  li("software engineering · machine learning", "text-muted"),
+  li("bengaluru, india · IST", "text-muted"),
+  li("builds cloud-native data infrastructure, blockchain supply chain tracking systems, and QML research.", "text-faint"),
 ];
 
 const LS_ITEMS: QItem[] = (() => {
@@ -108,10 +108,10 @@ const LS_ITEMS: QItem[] = (() => {
 })();
 
 const STACK_GROUPS: [string, string][] = [
-  ["rpa · automation · reverse engineering", "RPA & bot frameworks · API/Android RE · Puppeteer · Appium · SSL proxying · Burp Suite · Frida · Dify"],
-  ["frontend", "React · Next.js · TypeScript · Tailwind · React Native"],
-  ["backend & db", "Node.js · Python · PHP · PostgreSQL · MongoDB"],
-  ["cloud & infra", "GCP (Compute · Cloud Run) · AWS (ECS · Lambda) · Docker · CI/CD · Nginx · Linux/VPS"],
+  ["languages", "Python · JavaScript · C++ · SQL · Solidity"],
+  ["frameworks & libraries", "React · Flutter · Node.js · TensorFlow · PyTorch · pandas · NumPy"],
+  ["cloud & devops / data engineering", "AWS · GCP · Docker · CI/CD · Firebase · Digital Ocean · ETL Pipelines · BigQuery · Databricks · Data Warehousing · Data Visualization"],
+  ["ai/ml & blockchain", "LLMs · NLP · Deep Learning · Predictive Analytics · Smart Contracts · Ethereum · dApps"],
 ];
 
 const STACK_ITEMS: QItem[] = STACK_GROUPS.flatMap(([title, items], i) => [
@@ -122,11 +122,11 @@ const STACK_ITEMS: QItem[] = STACK_GROUPS.flatMap(([title, items], i) => [
 ]);
 
 const CONTACT_LINKS: [string, string, string][] = [
-  ["email", "work@udayps.com", "mailto:work@udayps.com"],
-  ["phone", "+91 8819923334", "tel:+918819923334"],
-  ["github", "github.com/UdayPS-4o", "https://github.com/UdayPS-4o"],
-  ["linkedin", "linkedin.com/in/uday-ps", "https://www.linkedin.com/in/uday-ps/"],
-  ["résumé", "Resume__Uday_PS.pdf", "/Resume__Uday_PS.pdf"],
+  ["email", "rohitgirishbelagali@gmail.com", "mailto:rohitgirishbelagali@gmail.com"],
+  ["phone", "+91 9611581107", "tel:+919611581107"],
+  ["github", "github.com/Rohit-girish-Belagali", "https://github.com/Rohit-girish-Belagali"],
+  ["linkedin", "linkedin.com/in/rohit-belagali", "https://www.linkedin.com/in/rohit-belagali/"],
+  ["résumé", "Resume__Rohit_Belagali.pdf", "/Resume__Rohit_Belagali.pdf"],
 ];
 
 const CONTACT_ITEMS: QItem[] = [
@@ -142,7 +142,7 @@ const CONTACT_ITEMS: QItem[] = [
 ];
 
 const BANNER_ITEMS: QItem[] = [
-  hi(`<span class="text-text">uday.exe</span><span class="text-faint"> — interactive shell [v2.6.0]</span>`),
+  hi(`<span class="text-text">rohit.exe</span><span class="text-faint"> — interactive shell [v2.6.0]</span>`),
   li("no public api? give me a minute.", "text-muted"),
   hi(
     `<span class="text-muted">type </span><span class="text-accent">help</span><span class="text-muted"> to list commands · tab completes · esc closes</span>`,
@@ -832,7 +832,7 @@ export default function Terminal() {
         <div
           ref={winRef}
           role="dialog"
-          aria-label="Interactive terminal — uday@portfolio"
+          aria-label="Interactive terminal — rohit@portfolio"
           className="terminal-open fixed z-[950] flex flex-col overflow-hidden rounded-lg border border-line bg-[#0b0b0e]/95 shadow-2xl backdrop-blur max-md:inset-x-3 max-md:bottom-3 max-md:top-[20%] md:bottom-28 md:left-6 md:h-[min(440px,70vh)] md:w-[min(620px,92vw)]"
           onClick={() => {
             const sel = document.getSelection();
@@ -848,7 +848,7 @@ export default function Terminal() {
               <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]/90" />
             </div>
             <span className="select-none font-mono text-[.66rem] tracking-[.08em] text-muted">
-              uday@portfolio: ~
+              rohit@portfolio: ~
             </span>
             <button
               type="button"

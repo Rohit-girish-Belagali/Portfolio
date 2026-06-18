@@ -33,7 +33,7 @@ export default function HeroVariationsPage() {
       "sys_init: boot core services... OK",
       "identity_graph: linking visitor session hashes... SUCCESS",
       "presence: active connection list synced",
-      "telemetry: active locationइंदौर / India",
+      "telemetry: active locationಬೆಂಗಳೂರು / India",
       "rpa_engine: executing automation schedule #296",
       "security: checking session privileges... ADMIN",
       "stack_audit: nodejs / typescript / python active",
@@ -100,14 +100,14 @@ export default function HeroVariationsPage() {
             <span>Reverse Engineering</span>
           </div>
           <h2 className="font-display text-[clamp(2rem,6vw,5.5rem)] font-semibold leading-[1.0] tracking-[-.02em]">
-            Uday Pratap <br />
-            <span className="text-transparent" style={{ WebkitTextStroke: "1px #ededf0" }}>Singh Parihar</span>
+            Rohit Girish <br />
+            <span className="text-transparent" style={{ WebkitTextStroke: "1px #ededf0" }}>Belagali</span>
           </h2>
           <p className="max-w-[44ch] text-sm md:text-base leading-relaxed text-[#8a8a93] pointer-events-auto">
             I ship production features and design autonomous workflows. Building AI products and system integrations that solve complex technical bottlenecks.
           </p>
           <div className="flex gap-8 font-display text-xs tracking-wider text-[#8a8a93]">
-            <span>Indore, India</span>
+            <span>Bengaluru, India</span>
             <span>{clockTime}</span>
           </div>
         </div>
@@ -143,8 +143,8 @@ export default function HeroVariationsPage() {
               System Operator // Live
             </span>
             <h2 className="font-mono text-[clamp(2rem,5vw,4.5rem)] font-bold uppercase tracking-tight leading-[0.95]">
-              Uday Pratap <br />
-              <span className="text-[#ccff3d]">Singh Parihar</span>
+              Rohit Girish <br />
+              <span className="text-[#ccff3d]">Belagali</span>
             </h2>
             <p className="font-mono max-w-[48ch] text-xs md:text-sm text-[#8a8a93] leading-relaxed mt-2">
               &gt; Shifting tech barriers through deep reverse engineering, server automation pipelines, and robust full-stack logic architectures.
@@ -210,7 +210,7 @@ export default function HeroVariationsPage() {
         <div className="relative z-[3] w-full pad-x flex flex-col md:flex-row gap-8 items-center justify-between">
           <div className="flex flex-col gap-4 max-w-xl">
             <h2 className="font-mono text-[3rem] md:text-[4.5rem] font-bold tracking-wider leading-[1.0] text-white">
-              UDAY.PS<span className="animate-pulse text-[#ccff3d]">_</span>
+              ROHIT.GB<span className="animate-pulse text-[#ccff3d]">_</span>
             </h2>
             <p className="font-mono text-xs uppercase tracking-widest text-[#ccff3d]/80 leading-relaxed">
               [+] Specialist in autonomous RPA workflows, AI tool chains, and application analysis.
@@ -224,13 +224,13 @@ export default function HeroVariationsPage() {
                 <span className="h-1.5 w-1.5 rounded-full bg-red-500" />
                 <span className="h-1.5 w-1.5 rounded-full bg-yellow-500" />
                 <span className="h-1.5 w-1.5 rounded-full bg-green-500" />
-                udayps@terminal:~
+                rohit@terminal:~
               </span>
               <span className="text-[9px] text-[#54545c]">ttyS001</span>
             </div>
             
             <div className="p-4 space-y-2 h-[220px] overflow-y-auto text-[#8a8a93] scrollbar-none">
-              <p className="text-white">Connecting to udayps.dev:443...</p>
+              <p className="text-white">Connecting to rohitbelagali.com:443...</p>
               <p className="text-green-400">Connection established. Loading modules.</p>
               {terminalLogs.map((log, index) => (
                 <p key={index} className="text-[#ededf0] leading-snug">{log}</p>
@@ -266,7 +266,7 @@ export default function HeroVariationsPage() {
             <span className="text-xs uppercase tracking-widest text-[#8a8a93]">Principal Engineer</span>
             <div>
               <h2 className="font-display text-[2.8rem] md:text-[4.5rem] font-bold leading-[1.0] tracking-tight">
-                Uday Pratap <span className="text-[#ccff3d]">Singh Parihar</span>
+                Rohit Girish <span className="text-[#ccff3d]">Belagali</span>
               </h2>
             </div>
           </div>
@@ -337,8 +337,8 @@ export default function HeroVariationsPage() {
           </div>
           
           <h2 className="font-display text-[3.2rem] md:text-[6.5rem] font-extrabold leading-[0.9] tracking-tighter">
-            UDAY PRATAP <br />
-            <span className="text-transparent" style={{ WebkitTextStroke: "1.5px #ccff3d" }}>SINGH PARIHAR</span>
+            ROHIT GIRISH <br />
+            <span className="text-transparent" style={{ WebkitTextStroke: "1.5px #ccff3d" }}>BELAGALI</span>
           </h2>
           
           <p className="max-w-[48ch] text-xs md:text-sm text-[#8a8a93] leading-relaxed mt-2 pointer-events-auto">

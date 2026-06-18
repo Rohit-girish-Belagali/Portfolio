@@ -7,10 +7,10 @@ import { GLYPHS, splitChars, scramble } from "@/lib/mythic/text";
 import { magnetize } from "@/lib/mythic/magnetic";
 import { onBooted, prefersReduced } from "@/lib/mythic/motion";
 
-const ROLES = ["Full-Stack", "RPA & Automation", "Reverse Engineering"];
+const ROLES = ["Software Engineering", "Machine Learning", "Blockchain & Web3"];
 
 const COPY =
-  "I build production features and ruthless automation: LLM-powered products, agentic workflows, and tools that thrive where the documentation runs out.";
+  "I design performance-driven software architectures, scalable machine learning systems, and decentralized web3 applications that solve complex technical challenges.";
 
 const NAME_CLS =
   "font-display font-bold leading-[.92] tracking-[-.04em] text-[2.8rem] md:text-[clamp(3rem,11.5vw,11.5rem)]";
@@ -241,12 +241,12 @@ export default function Hero() {
             <h1 className={`${NAME_CLS} relative z-[2]`}>
               <span className="hero-line">
                 <span ref={line1} className="block">
-                  UDAY PRATAP
+                  ROHIT GIRISH
                 </span>
               </span>
               <span className="hero-line">
                 <span ref={line2} className="text-stroke block">
-                  SINGH PARIHAR
+                  BELAGALI
                 </span>
               </span>
             </h1>
@@ -255,18 +255,18 @@ export default function Hero() {
               aria-hidden="true"
               className={`${NAME_CLS} pointer-events-none absolute inset-0 z-[1] text-accent2 opacity-0 mix-blend-screen`}
             >
-              UDAY PRATAP
+              ROHIT GIRISH
               <br />
-              SINGH PARIHAR
+              BELAGALI
             </div>
             <div
               ref={echoB}
               aria-hidden="true"
               className={`${NAME_CLS} pointer-events-none absolute inset-0 z-[1] text-accent3 opacity-0 mix-blend-screen`}
             >
-              UDAY PRATAP
+              ROHIT GIRISH
               <br />
-              SINGH PARIHAR
+              BELAGALI
             </div>
           </div>
 
