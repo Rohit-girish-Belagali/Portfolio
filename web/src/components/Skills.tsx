@@ -1,10 +1,10 @@
 import SectionHead from "./SectionHead";
 
 const CATS = [
-  { no: "A", title: "RPA, Automation & RE", items: ["RPA / Bot Frameworks", "API / Android Reverse Engineering", "Puppeteer", "Appium", "SSL Proxying", "Burp Suite", "Frida", "Dify"] },
-  { no: "B", title: "Frontend", items: ["React", "Next.js", "TypeScript", "Tailwind", "React Native"] },
-  { no: "C", title: "Backend & DB", items: ["Node.js", "Python", "PHP", "PostgreSQL", "MongoDB"] },
-  { no: "D", title: "Cloud & Infra", items: ["GCP · Compute · Cloud Run", "AWS · ECS · Lambda", "Docker", "CI / CD Pipelines", "Nginx · Reverse Proxy", "Linux · VPS Ops"] },
+  { no: "A", title: "Languages & Web", items: ["Python", "JavaScript", "C++", "SQL", "Solidity", "React", "Flutter", "Node.js"] },
+  { no: "B", title: "AI & ML / Quantum", items: ["PyTorch", "TensorFlow", "scikit-learn", "Qiskit", "PennyLane", "LLMs", "NLP", "Statistical Modeling"] },
+  { no: "C", title: "Data & Analytics", items: ["pandas / NumPy", "ETL Pipelines", "BigQuery", "Databricks", "Data Warehousing", "Time-Series Analysis"] },
+  { no: "D", title: "Cloud, DevOps & Ops", items: ["AWS", "GCP", "Docker", "CI/CD Pipelines", "Firebase", "Digital Ocean", "Grafana", "Alerting Systems"] },
 ];
 
 export default function Skills() {

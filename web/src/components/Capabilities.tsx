@@ -3,23 +3,23 @@ import SectionHead from "./SectionHead";
 const CAPS = [
   {
     no: "01",
-    title: "Product Engineering",
-    body: "End-to-end features across web and mobile with Next.js, React Native and Node. I take a feature from architecture and data modeling all the way to the last bug fix before release.",
+    title: "Software Engineering",
+    body: "Building reliable full-stack applications and cross-platform solutions. Shipped web and mobile interfaces using React, Flutter, Node.js, and Python, while establishing unified monorepos and CI/CD pipelines.",
   },
   {
     no: "02",
-    title: "Automation & RPA",
-    body: "High-concurrency systems that generate accounts, monitor live state, and act in real time. Built to stay fast and reliable under hundreds of parallel sessions and sudden demand spikes.",
+    title: "Data & ML Engineering",
+    body: "Designing robust data pipelines and cloud infrastructure to process massive datasets. Engineering optimized machine learning models for demand forecasting, logistics, and real-time visualization.",
   },
   {
     no: "03",
-    title: "Reverse Engineering",
-    body: "API and Android reverse engineering: traffic interception, payload decryption and protocol reconstruction. I build integrations where no public API exists and the only documentation is the wire.",
+    title: "Blockchain & Web3",
+    body: "Developing decentralized applications and automated trading bots. Integrating Uniswap DEX, decoding blockchain transactions, and deploying smart contracts across Solana and Ethereum networks.",
   },
   {
     no: "04",
-    title: "LLM & Agentic Systems",
-    body: "Agentic workflows that orchestrate LLMs against real data sources and return genuinely useful output: text, charts and structured responses wired into the rest of the product.",
+    title: "Quantum Computing",
+    body: "Investigating the intersection of quantum mechanics and machine learning. Implementing quantum circuits, feature maps, and QSVMs using Qiskit and PennyLane frameworks to benchmark performance gains.",
   },
 ];
 

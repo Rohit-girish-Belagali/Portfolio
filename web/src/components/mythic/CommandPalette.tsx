@@ -42,7 +42,7 @@ const COMMANDS: Command[] = [
   { id: "run-terminal", group: "RUN", label: "Open terminal", hint: "tty0", keywords: "terminal shell console tty cli", action: { type: "terminal" } },
   { id: "run-reboot", group: "RUN", label: "Replay boot sequence", hint: "reload", keywords: "boot reboot reload restart preloader replay", action: { type: "reload" } },
   { id: "lnk-github", group: "LNK", label: "GitHub", hint: "↗ /Rohit-girish-Belagali", keywords: "github code repos git", action: { type: "link", href: "https://github.com/Rohit-girish-Belagali" } },
-  { id: "lnk-linkedin", group: "LNK", label: "LinkedIn", hint: "↗ /in/rohit-belagali", keywords: "linkedin profile network", action: { type: "link", href: "https://www.linkedin.com/in/rohit-belagali/" } },
+  { id: "lnk-linkedin", group: "LNK", label: "LinkedIn", hint: "↗ /in/rohit-girish-belagali-414145368", keywords: "linkedin profile network", action: { type: "link", href: "https://www.linkedin.com/in/rohit-girish-belagali-414145368/" } },
   { id: "lnk-resume", group: "LNK", label: "Résumé", hint: "↗ pdf", keywords: "resume cv pdf download", action: { type: "link", href: "/Resume__Rohit_Belagali.pdf" } },
 ];
 

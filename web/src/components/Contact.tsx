@@ -35,7 +35,7 @@ export default function Contact() {
           {[
             { label: "+91 9611581107", href: "tel:+919611581107" },
             { label: "GitHub", href: "https://github.com/Rohit-girish-Belagali" },
-            { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-belagali" },
+            { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-girish-belagali-414145368/" },
             { label: "Résumé ↓", href: "/Resume__Rohit_Belagali.pdf" },
           ].map((l) => (
             <a

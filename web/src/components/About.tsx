@@ -1,8 +1,8 @@
 const STATS = [
-  { count: 7, suffix: "+", label: "Products shipped end to end" },
-  { count: 4, suffix: "+", label: "Platforms reverse‑engineered" },
-  { count: 1, suffix: "M+", label: "Users out-queued in a single drop" },
-  { count: 3, suffix: "+", label: "Years building production systems" },
+  { count: 3, suffix: "", label: "Completed engineering internships" },
+  { count: 1, suffix: "", label: "Peer-reviewed QML publication" },
+  { count: 99, suffix: "%+", label: "Uptime on optimized cloud infra" },
+  { count: 2, suffix: "+", label: "Years of research & engineering" },
 ];
 
 export default function About() {
@@ -21,20 +21,13 @@ export default function About() {
       <div className="grid grid-cols-1 items-start gap-[clamp(2rem,6vw,6rem)] md:grid-cols-[1.1fr_1fr]">
         <div className="reveal-fade space-y-[1.2rem] text-[clamp(1rem,1.5vw,1.15rem)] text-muted [&_strong]:font-semibold [&_strong]:text-text">
           <p>
-            I’m a full-stack developer drawn to the hard, undocumented edges of software. My work splits between two
-            things: shipping clean product features people actually use, and building automation that runs at a scale
-            and reliability the original system was never designed to expect.
+            I’m a software engineer and researcher drawn to building scalable systems and machine learning models. My work splits between designing hybrid quantum-classical AI architectures and developing robust full-stack applications.
           </p>
           <p>
-            I’ve been a <strong>founding engineer</strong> owning an entire logistics platform, a{" "}
-            <strong>software engineer</strong> wiring LLM agents into a production chatbot, and a{" "}
-            <strong>freelancer</strong> reverse-engineering encrypted APIs, bypassing industrial queue systems, and
-            orchestrating hundreds of concurrent sessions without things falling over.
+            I’ve been a <strong>Quantum AI Research Intern</strong> benchmarking QML models at IIIT Dharwad, a <strong>Full Stack Engineering Intern</strong> at Sharp Peak Consulting, and a <strong>Software Development Engineering Intern</strong> at Tradyon.ai building monorepo systems and LLM automation.
           </p>
           <p>
-            What ties it together is a stubborn curiosity about how things actually work under the hood, and the
-            patience to turn that understanding into something dependable. I’m looking for a team that ships fast and
-            isn’t afraid of the messy problems.
+            What ties it together is a stubborn curiosity about how complex systems behave under the hood, and the patience to design robust pipelines. I'm looking to collaborate on high-impact engineering challenges in ML, backend, or quantum computing.
           </p>
         </div>
 

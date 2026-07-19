@@ -85,7 +85,7 @@ const WHOAMI_ITEMS: QItem[] = [
   li("rohit girish belagali", "text-text"),
   li("software engineering · machine learning", "text-muted"),
   li("bengaluru, india · IST", "text-muted"),
-  li("builds cloud-native data infrastructure, blockchain supply chain tracking systems, and QML research.", "text-faint"),
+  li("builds full-stack applications, data & ML pipelines, and conducts Quantum AI research.", "text-faint"),
 ];
 
 const LS_ITEMS: QItem[] = (() => {
@@ -108,10 +108,10 @@ const LS_ITEMS: QItem[] = (() => {
 })();
 
 const STACK_GROUPS: [string, string][] = [
-  ["languages", "Python · JavaScript · C++ · SQL · Solidity"],
-  ["frameworks & libraries", "React · Flutter · Node.js · TensorFlow · PyTorch · pandas · NumPy"],
-  ["cloud & devops / data engineering", "AWS · GCP · Docker · CI/CD · Firebase · Digital Ocean · ETL Pipelines · BigQuery · Databricks · Data Warehousing · Data Visualization"],
-  ["ai/ml & blockchain", "LLMs · NLP · Deep Learning · Predictive Analytics · Smart Contracts · Ethereum · dApps"],
+  ["languages & web", "Python · JavaScript · C++ · SQL · Solidity · React · Flutter · Node.js"],
+  ["ai/ml & quantum", "PyTorch · TensorFlow · scikit-learn · Qiskit · PennyLane · LLMs · NLP · Statistical Modeling"],
+  ["data & analytics", "pandas / NumPy · ETL Pipelines · BigQuery · Databricks · Data Warehousing · Time-Series Analysis"],
+  ["cloud, devops & ops", "AWS · GCP · Docker · CI/CD · Firebase · Digital Ocean · Grafana · Alerting Systems"],
 ];
 
 const STACK_ITEMS: QItem[] = STACK_GROUPS.flatMap(([title, items], i) => [
@@ -125,7 +125,7 @@ const CONTACT_LINKS: [string, string, string][] = [
   ["email", "rohitgirishbelagali@gmail.com", "mailto:rohitgirishbelagali@gmail.com"],
   ["phone", "+91 9611581107", "tel:+919611581107"],
   ["github", "github.com/Rohit-girish-Belagali", "https://github.com/Rohit-girish-Belagali"],
-  ["linkedin", "linkedin.com/in/rohit-belagali", "https://www.linkedin.com/in/rohit-belagali/"],
+  ["linkedin", "linkedin.com/in/rohit-girish-belagali-414145368", "https://www.linkedin.com/in/rohit-girish-belagali-414145368/"],
   ["résumé", "Resume__Rohit_Belagali.pdf", "/Resume__Rohit_Belagali.pdf"],
 ];
 
