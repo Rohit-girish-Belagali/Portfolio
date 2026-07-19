@@ -20,7 +20,7 @@ const OBSERVED_SECTIONS = ["hero", "capabilities", ...LINKS.map((l) => l.id)];
 const SOCIALS = [
   { label: "rohitgirishbelagali@gmail.com", href: "mailto:rohitgirishbelagali@gmail.com" },
   { label: "GitHub", href: "https://github.com/Rohit-girish-Belagali" },
-  { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-belagali/" },
+  { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-girish-belagali-414145368/" },
   { label: "Résumé ↓", href: "/Resume__Rohit_Belagali.pdf" },
 ];
 

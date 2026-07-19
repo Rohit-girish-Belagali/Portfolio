@@ -12,7 +12,7 @@ const EMAIL = "rohitgirishbelagali@gmail.com";
 
 const SOCIALS = [
   { label: "GITHUB", href: "https://github.com/Rohit-girish-Belagali", external: true },
-  { label: "LINKEDIN", href: "https://www.linkedin.com/in/rohit-belagali", external: true },
+  { label: "LINKEDIN", href: "https://www.linkedin.com/in/rohit-girish-belagali-414145368/", external: true },
   { label: "RÉSUMÉ", href: "/Resume__Rohit_Belagali.pdf", external: true },
   { label: "CALL", href: "tel:+919611581107", external: false },
 ];

@@ -11,7 +11,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: verified",
     body: (
       <>
-        Software engineer and researcher drawn to building <em className="not-italic text-accent">scalable systems and machine learning models</em>. The work splits between engineering cloud-native data infrastructure and exploring cutting-edge quantum machine learning algorithms.
+        Software engineer and researcher drawn to building <em className="not-italic text-accent">scalable systems and quantum machine learning models</em>. My work spans hybrid quantum-classical AI pipelines, full-stack web applications, and statistical monitoring frameworks.
       </>
     ),
   },
@@ -19,7 +19,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: cross-ref 03",
     body: (
       <>
-        On record: <em className="not-italic text-accent">SDE intern</em> developing LLM-powered automation, <em className="not-italic text-accent">ML research intern</em> engineering blockchain-enabled tracking systems, and author of peer-reviewed research in Quantum Machine Learning.
+        On record: <em className="not-italic text-accent">Full Stack Engineering Intern</em> developing marketplaces, SDE intern building LLM automation workflows, and <em className="not-italic text-accent">Quantum AI Research Intern</em> benchmarking machine learning on simulated quantum hardware.
       </>
     ),
   },
@@ -27,7 +27,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: motive",
     body: (
       <>
-        Driven by a stubborn curiosity about <em className="not-italic text-accent">how complex systems behave</em> under the hood, and the patience to design robust pipelines. Looking to collaborate on high-impact backend, ML, or Web3 engineering challenges.
+        Driven by a stubborn curiosity about <em className="not-italic text-accent">how complex systems behave</em> under the hood, and the patience to design robust pipelines. Looking to collaborate on high-impact backend, ML, or Quantum engineering challenges.
       </>
     ),
   },
