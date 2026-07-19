@@ -1,4 +1,4 @@
-# Uday Pratap Singh — Portfolio (monorepo)
+# Rohit Girish Belagali — Portfolio (monorepo)
 
 ```
 portfolio-next/
