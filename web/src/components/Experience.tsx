@@ -2,19 +2,6 @@ import SectionHead from "./SectionHead";
 
 const JOBS = [
   {
-    year: "Aug 2026 to Present",
-    role: "Quantum AI Research Intern",
-    org: "IIIT Dharwad · Dharwad, India",
-    body: "Conducting research on benchmarking QML models for 3D computer vision and geometric learning, designing hybrid quantum-classical AI pipelines, and developing scalable benchmarking frameworks.",
-    points: [
-      "Benchmarked QML models for 3D computer vision and geometric learning tasks, establishing standardized evaluation metrics.",
-      "Designed hybrid quantum-classical AI pipelines by integrating deep learning models with quantum computing frameworks.",
-      "Developed scalable benchmarking frameworks comparing accuracy, latency, and memory under simulated quantum environments.",
-      "Optimized hybrid model architectures to minimize RAM consumption and embedded system resource utilization.",
-    ],
-    tags: ["Quantum ML", "Python", "PyTorch", "PennyLane", "Qiskit", "NumPy"],
-  },
-  {
     year: "Jun 2026 to Aug 2026",
     role: "Full Stack Engineering Intern",
     org: "Sharp Peak Consulting · Hong Kong SAR",

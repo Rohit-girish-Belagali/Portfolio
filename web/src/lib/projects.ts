@@ -19,6 +19,21 @@ export type Project = {
    --------------------------------------------------------- */
 export const PROJECTS: Project[] = [
   {
+    title: "Learning Capital and the Reverse Information Paradox",
+    client: "India Strategy Conference 2026",
+    year: "2026",
+    role: "Co-Author / Paper Presentation",
+    tagline: "A strategic framework for AI-native firms, accepted at ISC 2026, IIM Bangalore.",
+    desc: "Co-authored with Nageswara Guptha M: <strong>\"Learning Capital and the Reverse Information Paradox: A Strategic Framework for AI-Native Firms\"</strong>. Accepted for paper presentation at the India Strategy Conference 2026 (IIM Bangalore, 13–15 December 2026) after double-blind review, under Track 3: Technology, Innovation & Digital Transformation.",
+    bullets: [
+      "Proposal accepted for paper presentation following a double-blind review process (proposal no. 83, PID 1291).",
+      "Submitted in Track 3: Technology, Innovation & Digital Transformation.",
+      "Conference theme: Ecosystems and Strategy, leveraging entrepreneurship, institutions and technology; hosted at IIM Bangalore, 13–15 December 2026.",
+    ],
+    highlight: "Accepted for paper presentation at ISC 2026 (IIM Bangalore)",
+    stack: ["AI Strategy", "AI-Native Firms", "Learning Capital", "Strategic Framework"],
+  },
+  {
     title: "Automated Performance Monitoring & Anomaly Detection System",
     client: "Personal Project",
     year: "2025",

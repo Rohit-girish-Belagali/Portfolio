@@ -19,7 +19,7 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
     note: "//: cross-ref 03",
     body: (
       <>
-        On record: <em className="not-italic text-accent">Full Stack Engineering Intern</em> developing marketplaces, SDE intern building LLM automation workflows, and <em className="not-italic text-accent">Quantum AI Research Intern</em> benchmarking machine learning on simulated quantum hardware.
+        On record: <em className="not-italic text-accent">Founding Engineer</em> at a stealth startup working on AI chatbot safety, governance, and government compliance, <em className="not-italic text-accent">Full Stack Engineering Intern</em> developing marketplaces, and SDE intern building LLM automation workflows.
       </>
     ),
   },
@@ -35,9 +35,9 @@ const PARAGRAPHS: Array<{ note: string; body: ReactNode }> = [
 
 const STATS = [
   { value: 3, suffix: "+", label: "products shipped end-to-end" },
-  { value: 1, suffix: "", label: "peer-reviewed QML publication" },
+  { value: 2, suffix: "", label: "research papers: 1 published, 1 accepted" },
   { value: 99, suffix: "%+", label: "uptime on optimized data pipelines" },
-  { value: 3, suffix: "", label: "completed engineering internships" },
+  { value: 2, suffix: "", label: "completed engineering internships" },
 ];
 
 /* -------------------------------------------------- ascii portrait engine --- */

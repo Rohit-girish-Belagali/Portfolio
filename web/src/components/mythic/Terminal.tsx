@@ -85,7 +85,7 @@ const WHOAMI_ITEMS: QItem[] = [
   li("rohit girish belagali", "text-text"),
   li("software engineering · machine learning", "text-muted"),
   li("bengaluru, india · IST", "text-muted"),
-  li("builds full-stack applications, data & ML pipelines, and conducts Quantum AI research.", "text-faint"),
+  li("builds full-stack applications, data & ML pipelines, AI safety systems, and conducts quantum ML research.", "text-faint"),
 ];
 
 const LS_ITEMS: QItem[] = (() => {

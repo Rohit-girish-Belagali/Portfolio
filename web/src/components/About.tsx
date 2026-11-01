@@ -1,5 +1,5 @@
 const STATS = [
-  { count: 3, suffix: "", label: "Completed engineering internships" },
+  { count: 2, suffix: "", label: "Completed engineering internships" },
   { count: 1, suffix: "", label: "Peer-reviewed QML publication" },
   { count: 99, suffix: "%+", label: "Uptime on optimized cloud infra" },
   { count: 2, suffix: "+", label: "Years of research & engineering" },
@@ -24,7 +24,7 @@ export default function About() {
             I’m a software engineer and researcher drawn to building scalable systems and machine learning models. My work splits between designing hybrid quantum-classical AI architectures and developing robust full-stack applications.
           </p>
           <p>
-            I’ve been a <strong>Quantum AI Research Intern</strong> benchmarking QML models at IIIT Dharwad, a <strong>Full Stack Engineering Intern</strong> at Sharp Peak Consulting, and a <strong>Software Development Engineering Intern</strong> at Tradyon.ai building monorepo systems and LLM automation.
+            I’m a <strong>Founding Engineer</strong> working on AI chatbot safety and government compliance, and previously a <strong>Full Stack Engineering Intern</strong> at Sharp Peak Consulting and a <strong>Software Development Engineering Intern</strong> at Tradyon.ai building monorepo systems and LLM automation.
           </p>
           <p>
             What ties it together is a stubborn curiosity about how complex systems behave under the hood, and the patience to design robust pipelines. I'm looking to collaborate on high-impact engineering challenges in ML, backend, or quantum computing.
