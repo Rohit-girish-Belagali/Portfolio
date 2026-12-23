@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import { API_BASE, resolveWsUrl } from "@/lib/api";
+import DsaPanel from "./DsaPanel";
 
 /* ────────────────────────── types ────────────────────────── */
 
@@ -31,6 +32,7 @@ interface Visit {
   browser: string;
   gpu: string;
   fingerprint: string;
+  page?: string;
   createdAt: string;
 }
 
@@ -51,6 +53,7 @@ interface LiveConn {
   device: string;
   ip: string;
   fingerprint: string;
+  page?: string;
 }
 
 interface ChatMsg {
@@ -64,7 +67,7 @@ interface ChatMsg {
 
 /* ────────────────────────── constants ────────────────────── */
 
-const TABS = ["Live", "Visits", "Identity Graph", "Chat"] as const;
+const TABS = ["Live", "Visits", "Identity Graph", "Chat", "DSA"] as const;
 type Tab = (typeof TABS)[number];
 
 /* ────────────────────────── component ────────────────────── */
@@ -483,13 +486,17 @@ export default function AdminPage() {
 
       {/* ── panels ── */}
       <div className="rounded-2xl border border-white/[0.06] bg-[#131318]/60 shadow-2xl shadow-black/40 backdrop-blur-md">
+        {/* ─── DSA / NeetCode ─── */}
+        {tab === "DSA" && token && <DsaPanel token={token} />}
+
         {/* ─── Live ─── */}
         {tab === "Live" && (
           <Panel title="Live Connections" count={data?.liveConnections?.length}>
             <Table
-              heads={["ID", "Visitor ID", "Device", "IP", "Fingerprint"]}
+              heads={["ID", "Page", "Visitor ID", "Device", "IP", "Fingerprint"]}
               rows={(data?.liveConnections ?? []).map((c) => [
                 truncate(c.id, 12),
+                c.page || "—",
                 truncate(c.visitorId, 16),
                 c.device || "—",
                 c.ip || "—",
@@ -506,6 +513,7 @@ export default function AdminPage() {
             <Table
               heads={[
                 "Time",
+                "Page",
                 "Visitor ID",
                 "IP",
                 "City",
@@ -518,6 +526,7 @@ export default function AdminPage() {
               ]}
               rows={(data?.visits ?? []).map((v) => [
                 fmtTime(v.createdAt),
+                v.page || "—",
                 truncate(v.visitorId, 14),
                 v.ip || "—",
                 v.city || "—",

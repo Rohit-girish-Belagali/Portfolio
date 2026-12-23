@@ -64,6 +64,18 @@ API container), so `NEXT_PUBLIC_WS_URL` is only needed locally.
 3. (Optional) set `ADMIN_TOKEN` in the Dokploy env to protect `/api/stats`.
 4. The `portfolio-data` volume keeps the SQLite visitor database across redeploys.
 
+## DSA log (`/dsa`)
+NeetCode practice tracker with estimated hours. The website is on Vercel; the API syncs every 10 minutes into SQLite.
+
+**API:** runs as a small Node service behind an HTTPS reverse proxy at `api.rohitgb.info`. Admin credentials and the database stay on the server.
+To update it, copy `api/` there, run `npm ci && npm run build`, and restart the service.
+
+**Website setting:** `NEXT_PUBLIC_API_URL=https://api.rohitgb.info` in Vercel.
+
+**NeetCode:** sign in at `/admin` → DSA and paste your refresh token. The panel shows how to get it.
+
+**Local testing without a NeetCode account:** see `api/scripts/mock-neetcode.ts`.
+
 ## Editing content
 - Projects: `web/src/lib/projects.ts`
 - Covers / résumé: `web/public/assets/`, `web/public/Resume__Uday_PS.pdf`

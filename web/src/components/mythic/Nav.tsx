@@ -18,6 +18,7 @@ const LINKS = [
 const OBSERVED_SECTIONS = ["hero", "capabilities", ...LINKS.map((l) => l.id)];
 
 const SOCIALS = [
+  { label: "#DSA log", href: "/dsa" },
   { label: "rohitgirishbelagali@gmail.com", href: "mailto:rohitgirishbelagali@gmail.com" },
   { label: "GitHub", href: "https://github.com/Rohit-girish-Belagali" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/rohit-girish-belagali-414145368/" },
@@ -221,6 +222,13 @@ export default function Nav() {
               />
             </a>
           ))}
+          <a
+            href="/dsa"
+            data-cursor-stick
+            className={`relative font-mono text-[.78rem] uppercase tracking-[.15em] text-text transition-colors duration-300 hover:text-accent ${FOCUS_RING}`}
+          >
+            <span data-scramble-hover>#DSA</span>
+          </a>
         </nav>
 
         {/* right: palette trigger + burger */}
